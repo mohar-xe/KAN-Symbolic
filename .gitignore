@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Project artifacts
+outputs/
+*.pt
+loss_*.png
+
+# Local docs (not published to the repo)
+docs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
